@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Source Sans 3', sans-serif;
+  color: #1a1f1c;
+  /* Soft linen wash — not a flat single color */
+  background:
+    radial-gradient(ellipse 80% 50% at 10% -10%, #dfe6d8 0%, transparent 55%),
+    radial-gradient(ellipse 60% 40% at 100% 0%, #d4ddd8 0%, transparent 50%),
+    #f3f5f1;
+}

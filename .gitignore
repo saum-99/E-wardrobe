@@ -1,0 +1,28 @@
+# Environment (keep the example)
+.env
+.env.*
+!.env.example
+
+# Backend data: uploaded photos and the SQLite database
+backend/uploads/*
+!backend/uploads/.gitkeep
+*.db
+*.sqlite
+*.sqlite3
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Node / frontend build
+node_modules/
+dist/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.log
